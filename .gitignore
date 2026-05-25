@@ -1,0 +1,25 @@
+# Keil C51 build outputs
+*.OBJ
+*.LST
+*.M51
+*.lnp
+*.plg
+*.uvgui.*
+*.uvguix.*
+/keil/project
+/keil/main.__i
+
+# Keep the HEX file because Proteus simulation uses it directly.
+!keil/project.hex
+
+# Proteus local workspace and backup files
+*.workspace
+*.pdsbak
+Backup Of *
+Last Loaded *
+
+# Editor and OS files
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
